@@ -116,8 +116,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-11-23 10:21:58",
-        "TaxonomyTerms": "Basic Needs - Food - Emergency Food - Food Pantries; Basic Needs - Food - Food Collection and Storage; Basic Needs - Food - Food Bank Referral Programs; Basic Needs - Food - Food Outlets - Grocery Delivery",
-        "TaxonomyCodes": "BD-1800.2000; BD-1875; BD-1850; BD-2400.2590",
+        "TaxonomyTerms": "Basic Needs - Food - Food Collection and Storage; Basic Needs - Food - Food Bank Referral Programs; Basic Needs - Food - Food Outlets - Grocery Delivery; Basic Needs - Food - Emergency Food - Food Pantries",
+        "TaxonomyCodes": "BD-1875; BD-1850; BD-2400.2590; BD-1800.2000",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "None",
         "Eligibility": "Distribution centre for food banks and other community food programs that serve residents only<br />\r\n<strong>Food Bank 2 Home Delivery Program</strong> residents unable to visit their local food bank due to mobility restrictions, physical disability or short/long-term illness and does not have an adult-aged household member able to visit a food bank on their behalf. Medical documentation may be requested",
@@ -178,8 +178,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-11-19 13:25:40",
-        "TaxonomyTerms": "Basic Needs - Food - Emergency Food - Food Pantries; Organizational/Community/International Services - Information Services - Information and Referral - Comprehensive Information and Referral; Organizational/Community/International Services - Community Facilities/Centers - Multipurpose Centers - Neighborhood Multipurpose Centers; Income Support and Employment - Employment - Employment Preparation - Prejob Guidance; Basic Needs - Material Goods - Personal Goods/Services - Clothing - Diapers; Basic Needs - Food - Emergency Food - Specialty Food Providers - Formula/Baby Food; Individual and Family Life - Individual and Family Support Services - Holiday Programs - Christmas Programs; Basic Needs - Food - Meals - Community Meals",
-        "TaxonomyCodes": "BD-1800.2000; TJ-3000.1500; TC-5500.6000; ND-2000.6500; BM-6500.1500-150; BD-1800.8200-250; PH-2950.1500; BD-5000.1470",
+        "TaxonomyTerms": "Basic Needs - Food - Emergency Food - Food Pantries; Organizational/Community/International Services - Information Services - Information and Referral - Comprehensive Information and Referral; Organizational/Community/International Services - Community Facilities/Centers - Multipurpose Centers - Neighborhood Multipurpose Centers; Income Support and Employment - Employment - Employment Preparation - Prejob Guidance; Basic Needs - Material Goods - Personal Goods/Services - Clothing - Diapers; Basic Needs - Food - Emergency Food - Specialty Food Providers - Formula/Baby Food; Basic Needs - Food - Meals - Community Meals; Individual and Family Life - Individual and Family Support Services - Holiday Programs - Christmas Programs",
+        "TaxonomyCodes": "BD-1800.2000; TJ-3000.1500; TC-5500.6000; ND-2000.6500; BM-6500.1500-150; BD-1800.8200-250; BD-5000.1470; PH-2950.1500",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "None",
         "Eligibility": "Food bank -- residents living in postal codes beginning with L5E, L5G, L5H, L5J and those experiencing homelessness<br />\r\nOther programs open to all",
@@ -1270,8 +1270,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-03-25 14:48:15",
-        "TaxonomyTerms": "Basic Needs - Food - Meals - Senior Meals; Basic Needs - Food - Food Outlets - Grocery Delivery; Basic Needs - Food - Meals - School Meals",
-        "TaxonomyCodes": "BD-5000.1500; BD-2400.2590; BD-5000.8200",
+        "TaxonomyTerms": "Basic Needs - Food - Food Outlets - Grocery Delivery; Basic Needs - Food - Meals - School Meals; Basic Needs - Food - Meals - Senior Meals",
+        "TaxonomyCodes": "BD-2400.2590; BD-5000.8200; BD-5000.1500",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "None",
         "Eligibility": "People dealing with hunger, poverty and homelessness",
@@ -1598,8 +1598,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-07-16 15:16:28",
-        "TaxonomyTerms": "Individual and Family Life - Individual and Family Support Services - Holiday Programs - Christmas Programs; Basic Needs - Food - Emergency Food - Food Pantries; Individual and Family Life - Volunteer Opportunities",
-        "TaxonomyCodes": "PH-2950.1500; BD-1800.2000; PX",
+        "TaxonomyTerms": "Basic Needs - Food - Emergency Food - Food Pantries; Individual and Family Life - Volunteer Opportunities; Individual and Family Life - Individual and Family Support Services - Holiday Programs - Christmas Programs",
+        "TaxonomyCodes": "BD-1800.2000; PX; PH-2950.1500",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "None",
         "Eligibility": "Low-income individuals and families<br/>\r\nChristmas assistance for single person and families <br/>\r\nServes those living in postal code areas beginning with L4V, L4W, L4X, L4Y, L4Z, L5A, L5B, L5E, L5G, L5P, L5R, L5S and L5T",
@@ -2586,8 +2586,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-04-15 15:51:48",
-        "TaxonomyTerms": "Basic Needs - Material Goods - Personal Goods/Services - Clothing - Diapers; Basic Needs - Food - Emergency Food - Specialty Food Providers - Formula/Baby Food; Individual and Family Life - Individual and Family Support Services - Personal Enrichment - Self Esteem Workshops; Health Care - Human Reproduction - Family Planning - Pregnancy Counseling - Pro-Life Pregnancy Counseling; Individual and Family Life - Individual and Family Support Services - Companionship - Mentoring Programs - Adult Mentoring Programs * Mothers; Basic Needs - Material Goods - Personal Goods/Services - Clothing - Baby Clothing; Basic Needs - Material Goods - Personal Goods/Services - Clothing - Maternity Clothing; Individual and Family Life - Individual and Family Support Services - Adoption Services * Faith Based Organizational Perspective; Individual and Family Life - Individual and Family Support Services - Parenting Education - Expectant/New Parent Assistance - General Expectant/New Parent Assistance * Faith Based Organizational Perspective; Individual and Family Life - Individual and Family Support Services - Parenting Education - Parenting Skills Classes",
-        "TaxonomyCodes": "BM-6500.1500-150; BD-1800.8200-250; PH-6200.7800; LJ-2000.6500-700; PH-1400.5000-050 * YK-6500.4900; BM-6500.1500-100; BM-6500.1500-500; PH-0300 * YQ-1980; PH-6100.1800-250 * YQ-1980; PH-6100.6800",
+        "TaxonomyTerms": "Basic Needs - Food - Emergency Food - Specialty Food Providers - Formula/Baby Food; Individual and Family Life - Individual and Family Support Services - Personal Enrichment - Self Esteem Workshops; Health Care - Human Reproduction - Family Planning - Pregnancy Counseling - Pro-Life Pregnancy Counseling; Individual and Family Life - Individual and Family Support Services - Companionship - Mentoring Programs - Adult Mentoring Programs * Mothers; Basic Needs - Material Goods - Personal Goods/Services - Clothing - Baby Clothing; Basic Needs - Material Goods - Personal Goods/Services - Clothing - Maternity Clothing; Individual and Family Life - Individual and Family Support Services - Adoption Services * Faith Based Organizational Perspective; Individual and Family Life - Individual and Family Support Services - Parenting Education - Expectant/New Parent Assistance - General Expectant/New Parent Assistance * Faith Based Organizational Perspective; Individual and Family Life - Individual and Family Support Services - Parenting Education - Parenting Skills Classes; Basic Needs - Material Goods - Personal Goods/Services - Clothing - Diapers",
+        "TaxonomyCodes": "BD-1800.8200-250; PH-6200.7800; LJ-2000.6500-700; PH-1400.5000-050 * YK-6500.4900; BM-6500.1500-100; BM-6500.1500-500; PH-0300 * YQ-1980; PH-6100.1800-250 * YQ-1980; PH-6100.6800; BM-6500.1500-150",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "None",
         "Eligibility": "Pregnant or parenting women, including teens",
@@ -2788,8 +2788,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-05-05 08:35:09",
-        "TaxonomyTerms": "Consumer Services - Consumer Regulation - Records/Licenses/Permits - Food Handling Permits; Income Support and Employment - Employment - Job Finding Assistance - Job Search Resource Centers * Immigrants/Refugees; Income Support and Employment - Employment - Training and Employment Programs - Immigrant/Refugee Employment Programs * Internationally Trained Skilled Workers; Individual and Family Life - Individual and Family Support Services - Companionship - Mentoring Programs - Adult Mentoring Programs * Immigrants/Refugees; Organizational/Community/International Services - Community Economic Development and Finance - Business Development - Business Assistance Services",
-        "TaxonomyCodes": "DF-7000.2250; ND-3500.3700 * YE-3500; ND-6500.3300 * YL-3500.3300; PH-1400.5000-050 * YE-3500; TB-0900.0650",
+        "TaxonomyTerms": "Income Support and Employment - Employment - Job Finding Assistance - Job Search Resource Centers * Immigrants/Refugees; Income Support and Employment - Employment - Training and Employment Programs - Immigrant/Refugee Employment Programs * Internationally Trained Skilled Workers; Individual and Family Life - Individual and Family Support Services - Companionship - Mentoring Programs - Adult Mentoring Programs * Immigrants/Refugees; Consumer Services - Consumer Regulation - Records/Licenses/Permits - Food Handling Permits; Organizational/Community/International Services - Community Economic Development and Finance - Business Development - Business Assistance Services",
+        "TaxonomyCodes": "ND-3500.3700 * YE-3500; ND-6500.3300 * YL-3500.3300; PH-1400.5000-050 * YE-3500; DF-7000.2250; TB-0900.0650",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "None",
         "Eligibility": "Services focused on newcomers to Canada who are permanent residents, Convention refugees, or live-in-caregivers",
@@ -3340,8 +3340,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-12-09 09:24:59",
-        "TaxonomyTerms": "Basic Needs - Transportation - Local Transportation - Paratransit Programs - Non-Emergency Medical Transportation; Organizational/Community/International Services - Community Facilities/Centers - Multipurpose Centers - Neighborhood Multipurpose Centers; Basic Needs - Transportation - Local Transportation - Paratransit Programs - Disability Related Transportation; Individual and Family Life - Individual and Family Support Services - Escort Programs; Education - Educational Programs - Adult Education - Second Language Programs - English as a Second Language; Individual and Family Life - Leisure Activities/Recreation - Physical Fitness * Older Adults; Basic Needs - Transportation - Local Transportation - Paratransit Programs - Senior Ride Programs; Individual and Family Life - Volunteer Opportunities; Individual and Family Life - Leisure Activities/Recreation - Recreational Activities/Sports - General Recreational Activities/Sports * Older Adults; Individual and Family Life - Individual and Family Support Services - Case/Care Management; Individual and Family Life - Individual and Family Support Services - Cultural Transition Facilitation; Organizational/Community/International Services - Information Services - Information and Referral - Comprehensive Information and Referral * Immigrants/Refugees; Education - Educational Support Services - Test Preparation - Citizenship Test Preparation",
-        "TaxonomyCodes": "BT-4500.6500-500; TC-5500.6000; BT-4500.6500-170; PH-2200; HH-0500.8000-150; PL-6600 * YB-8000; BT-4500.6500-800; PX; PL-7000.4360 * YB-8000; PH-1000; PH-1450.6000; TJ-3000.1500 * YE-3500; HL-8500.1400",
+        "TaxonomyTerms": "Organizational/Community/International Services - Community Facilities/Centers - Multipurpose Centers - Neighborhood Multipurpose Centers; Basic Needs - Transportation - Local Transportation - Paratransit Programs - Disability Related Transportation; Individual and Family Life - Individual and Family Support Services - Escort Programs; Education - Educational Programs - Adult Education - Second Language Programs - English as a Second Language; Individual and Family Life - Leisure Activities/Recreation - Physical Fitness * Older Adults; Basic Needs - Transportation - Local Transportation - Paratransit Programs - Senior Ride Programs; Individual and Family Life - Volunteer Opportunities; Individual and Family Life - Leisure Activities/Recreation - Recreational Activities/Sports - General Recreational Activities/Sports * Older Adults; Individual and Family Life - Individual and Family Support Services - Case/Care Management; Basic Needs - Transportation - Local Transportation - Paratransit Programs - Non-Emergency Medical Transportation; Individual and Family Life - Individual and Family Support Services - Cultural Transition Facilitation; Organizational/Community/International Services - Information Services - Information and Referral - Comprehensive Information and Referral * Immigrants/Refugees; Education - Educational Support Services - Test Preparation - Citizenship Test Preparation",
+        "TaxonomyCodes": "TC-5500.6000; BT-4500.6500-170; PH-2200; HH-0500.8000-150; PL-6600 * YB-8000; BT-4500.6500-800; PX; PL-7000.4360 * YB-8000; PH-1000; BT-4500.6500-500; PH-1450.6000; TJ-3000.1500 * YE-3500; HL-8500.1400",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "None for most programs, supports available through CCS\r\nSeniors Health and Wellness - program fees\r\nTransportation - fees",
         "Eligibility": "Varies by program<br />\r\n<strong>Newcomer services</strong> - new immigrants and convention refugees<br />\r\n<strong>Seniors Health and Wellness</strong> - 55 years and older<br /> \r\n<strong>Transportation services</strong><strong> </strong>- 60 years and older, and adults 16 years and older with short term or long-term disabilities<br />\r\n<strong>Life for Youth</strong><strong> </strong>- career assistance for youth 15-29 years, out of school and currently not working",
@@ -4414,6 +4414,74 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -79.7429565,
+          43.5889203
+        ]
+      },
+      "properties": {
+        "id": 97730571,
+        "CurrentId": 97730571,
+        "ParentId": 71130114,
+        "PublicName": "Peel Region. Housing and Shelter - Surveyor's Shelter",
+        "Score": 105,
+        "ServiceArea": [
+          "Peel Region"
+        ],
+        "Distance": 20,
+        "Description": "<p>Temporary emergency shelter with 107 rooms for families, including food, clothing, psycho-social support, help obtaining affordable housing, transition support to independent living, referrals to community agencies, employment supports</p>",
+        "Latitude": 43.5889203,
+        "Longitude": -79.7429565,
+        "PhysicalAddressStreet1": "2420 Surveyor Rd",
+        "PhysicalAddressStreet2": "",
+        "PhysicalAddressCity": "Mississauga",
+        "PhysicalAddressProvince": "ON",
+        "PhysicalAddressPostalCode": "L5N 4E6",
+        "PhysicalAddressCountry": "Canada",
+        "MailingAttentionName": "",
+        "MailingAddressStreet1": "2420 Surveyor Rd",
+        "MailingAddressStreet2": "",
+        "MailingAddressCity": "Mississauga",
+        "MailingAddressProvince": "ON",
+        "MailingAddressPostalCode": "L5N 4E6",
+        "MailingAddressCountry": "Canada",
+        "PhoneNumbers": [
+          {
+            "Phone": "No public telephone number",
+            "Name": "Office",
+            "Description": "",
+            "Type": ""
+          },
+          {
+            "Phone": "905-450-1996",
+            "Name": "Crisis",
+            "Description": "Central Intake Line",
+            "Type": ""
+          }
+        ],
+        "Website": "https://peelregion.ca/housing-social-support/homeless-support/shelters",
+        "Email": "info@peelregion.ca",
+        "Hours": "Mon-Sun 24 hours",
+        "Hours2": "Mon 0000 - 2400; Tue 0000 - 2400; Wed 0000 - 2400; Thu 0000 - 2400; Fri 0000 - 2400; Sat 0000 - 2400; Sun 0000 - 2400; ",
+        "MinAge": "",
+        "MaxAge": "",
+        "UpdatedOn": "2026-10-06 13:19:14",
+        "TaxonomyTerms": "Basic Needs - Housing/Shelter - Emergency Shelter - Homeless Shelter * Families",
+        "TaxonomyCodes": "BH-1800.8500 * YK-2000",
+        "LastVerifiedByPhoneNumber": "Not Available",
+        "FeeStructureSource": "None",
+        "Eligibility": "Families who are experiencing homelessness",
+        "AgencyClassification": "",
+        "AgencyDescription": "<p>Temporary emergency shelter with 107 rooms for families, including food, clothing, psycho-social support, help obtaining affordable housing, transition support to independent living, referrals to community agencies, employment supports</p>",
+        "ParentAgency": "Peel Region. Housing and Shelter",
+        "RecordOwner": "Findhelp Information Services",
+        "FoodProgram": "Food Bank"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -79.743201,
           43.582342
         ]
@@ -4766,6 +4834,130 @@
         "AgencyClassification": "",
         "AgencyDescription": "<p><strong>Community Support and Outreach program</strong></p><ul><li>safety planning, emotional support, information and referrals, and problem-solving, and assistance in accessing housing and shelter support, and legal and immigration support</li></ul><p><strong>Hampers for Hope</strong></p><ul><li>survivors that are part of the Community Support and Outreach program will have access to bi-weekly hampers filled with food and other basic need items</li></ul><p><strong>Public Education</strong></p><ul><li>offer programming to community organizations, groups, schools and workplaces on a range of topics connected to gender-based violence</li></ul><p><strong>Crisis support line, emergency shelter, and centralized intake for transitional housing (see separate listing)</strong></p>",
         "ParentAgency": "Embrave: Agency to End Violence ",
+        "RecordOwner": "Findhelp Information Services",
+        "FoodProgram": "Food Education Program (Communal Cooking)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.590979,
+          43.609851
+        ]
+      },
+      "properties": {
+        "id": 98004025,
+        "CurrentId": 98004025,
+        "ParentId": 69807402,
+        "PublicName": "Dixie Bloor Neighbourhood Centre - Growing Together in Peel ",
+        "Score": 105,
+        "ServiceArea": [
+          "Peel Region"
+        ],
+        "Distance": 25,
+        "Description": "<p><br /></p><ul>\t<li>for families with young children birth-6 years looking for extra help and living on low incomes </li>\t<li>play programs, parenting information, emotional support</li>\t<li>nutrition programs/food security </li></ul><p><br /></p>",
+        "Latitude": 43.609851,
+        "Longitude": -79.590979,
+        "PhysicalAddressStreet1": "3145 Queen Frederica Dr",
+        "PhysicalAddressStreet2": "",
+        "PhysicalAddressCity": "Mississauga",
+        "PhysicalAddressProvince": "ON",
+        "PhysicalAddressPostalCode": "L4Y 3A7",
+        "PhysicalAddressCountry": "Canada",
+        "MailingAttentionName": "",
+        "MailingAddressStreet1": "3145 Queen Frederica Dr",
+        "MailingAddressStreet2": "",
+        "MailingAddressCity": "Mississauga",
+        "MailingAddressProvince": "ON",
+        "MailingAddressPostalCode": "L4Y 3A7",
+        "MailingAddressCountry": "Canada",
+        "PhoneNumbers": [
+          {
+            "Phone": "416-301-7521",
+            "Name": "Office",
+            "Description": "",
+            "Type": ""
+          }
+        ],
+        "Website": "https://www.dixiebloor.ca",
+        "Email": "EarlyONQF@dixiebloor.ca",
+        "Hours": "<p>Queen Frederica: Tue 9:15 am-10:45 am and 11 am-12:30 pm; Applewood Hills Park: Wed 9:30 am-11:30 am</p>",
+        "Hours2": "Tue 0915 - 1230; Wed 0930 - 1130; ",
+        "MinAge": "",
+        "MaxAge": "",
+        "UpdatedOn": "2026-12-14 14:51:33",
+        "TaxonomyTerms": "Individual and Family Life - Individual and Family Support Services - Family Based Services - Family Resource Centers/Outreach; Organizational/Community/International Services - Information Services - Information and Referral - Specialized Information and Referral * Families; Health Care - Health Supportive Services - Health Education - Nutrition Education * Families; Individual and Family Life - Individual and Family Support Services - Parenting Education - Parenting Skills Classes; Individual and Family Life - Social Development and Enrichment - Parent/Child Activity Groups",
+        "TaxonomyCodes": "PH-2360.2400; TJ-3000.8000 * YK-2000; LH-2700.6000 * YK-2000; PH-6100.6800; PS-6500",
+        "LastVerifiedByPhoneNumber": "Not Available",
+        "FeeStructureSource": "None",
+        "Eligibility": "Families with young children birth to 6 years",
+        "AgencyClassification": "",
+        "AgencyDescription": "<p><br /></p><ul>\t<li>for families with young children birth-6 years looking for extra help and living on low incomes </li>\t<li>play programs, parenting information, emotional support</li>\t<li>nutrition programs/food security </li></ul><p><br /></p>",
+        "ParentAgency": "Dixie Bloor Neighbourhood Centre",
+        "RecordOwner": "Findhelp Information Services",
+        "FoodProgram": "Food Education Program (Communal Cooking)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.589359,
+          43.608695
+        ]
+      },
+      "properties": {
+        "id": 96987177,
+        "CurrentId": 96987177,
+        "ParentId": 69807402,
+        "PublicName": "Dixie Bloor Neighbourhood Centre - Growing Together in Peel ",
+        "Score": 105,
+        "ServiceArea": [
+          "Peel Region"
+        ],
+        "Distance": 25,
+        "Description": "<p><br /></p><ul>\t<li>for families with young children birth-6 years looking for extra help and living on low incomes </li>\t<li>play programs, parenting information, emotional support</li>\t<li>nutrition programs/food security </li></ul><p><br /></p>",
+        "Latitude": 43.608695,
+        "Longitude": -79.589359,
+        "PhysicalAddressStreet1": "3070 Queen Frederica Dr",
+        "PhysicalAddressStreet2": "Unit 48",
+        "PhysicalAddressCity": "Mississauga",
+        "PhysicalAddressProvince": "ON",
+        "PhysicalAddressPostalCode": "L4Y 3A9",
+        "PhysicalAddressCountry": "Canada",
+        "MailingAttentionName": "",
+        "MailingAddressStreet1": "3070 Queen Frederica Dr",
+        "MailingAddressStreet2": "Unit 48",
+        "MailingAddressCity": "Mississauga",
+        "MailingAddressProvince": "ON",
+        "MailingAddressPostalCode": "L4Y 3A9",
+        "MailingAddressCountry": "Canada",
+        "PhoneNumbers": [
+          {
+            "Phone": "416-301-7521",
+            "Name": "Office",
+            "Description": "",
+            "Type": ""
+          }
+        ],
+        "Website": "https://www.dixiebloor.ca",
+        "Email": "EarlyONQF@dixiebloor.ca",
+        "Hours": "<p>Queen Frederica: Tue 9:15 am-10:45 am and 11 am-12:30 pm; Applewood Hills Park: Wed 9:30 am-11:30 am</p>",
+        "Hours2": "Tue 0915 - 1230; Wed 0930 - 1130; ",
+        "MinAge": "",
+        "MaxAge": "",
+        "UpdatedOn": "2026-12-14 14:51:33",
+        "TaxonomyTerms": "Individual and Family Life - Individual and Family Support Services - Family Based Services - Family Resource Centers/Outreach; Organizational/Community/International Services - Information Services - Information and Referral - Specialized Information and Referral * Families; Health Care - Health Supportive Services - Health Education - Nutrition Education * Families; Individual and Family Life - Individual and Family Support Services - Parenting Education - Parenting Skills Classes; Individual and Family Life - Social Development and Enrichment - Parent/Child Activity Groups",
+        "TaxonomyCodes": "PH-2360.2400; TJ-3000.8000 * YK-2000; LH-2700.6000 * YK-2000; PH-6100.6800; PS-6500",
+        "LastVerifiedByPhoneNumber": "Not Available",
+        "FeeStructureSource": "None",
+        "Eligibility": "Families with young children birth to 6 years",
+        "AgencyClassification": "",
+        "AgencyDescription": "<p><br /></p><ul>\t<li>for families with young children birth-6 years looking for extra help and living on low incomes </li>\t<li>play programs, parenting information, emotional support</li>\t<li>nutrition programs/food security </li></ul><p><br /></p>",
+        "ParentAgency": "Dixie Bloor Neighbourhood Centre",
         "RecordOwner": "Findhelp Information Services",
         "FoodProgram": "Food Education Program (Communal Cooking)"
       }
@@ -5329,8 +5521,8 @@
         "MinAge": "",
         "MaxAge": "",
         "UpdatedOn": "2026-08-31 14:10:21",
-        "TaxonomyTerms": "Basic Needs - Food - Meals - Community Meals * Older Adults; Individual and Family Life - Leisure Activities/Recreation - Recreational Activities/Sports - General Recreational Activities/Sports * Older Adults; Health Care - Health Supportive Services - Health Education - Nutrition Education * Older Adults; Individual and Family Life - Social Development and Enrichment - Social Clubs/Events * Older Adults; Health Care - Health Supportive Services - Health Education - Wellness Programs * Older Adults; Individual and Family Life - Leisure Activities/Recreation - Travel * Older Adults",
-        "TaxonomyCodes": "BD-5000.1470 * YB-8000; PL-7000.4360 * YB-8000; LH-2700.6000 * YB-8000; PS-8000 * YB-8000; LH-2700.9500 * YB-8000; PL-8700 * YB-8000",
+        "TaxonomyTerms": "Individual and Family Life - Leisure Activities/Recreation - Recreational Activities/Sports - General Recreational Activities/Sports * Older Adults; Health Care - Health Supportive Services - Health Education - Nutrition Education * Older Adults; Individual and Family Life - Social Development and Enrichment - Social Clubs/Events * Older Adults; Health Care - Health Supportive Services - Health Education - Wellness Programs * Older Adults; Basic Needs - Food - Meals - Community Meals * Older Adults; Individual and Family Life - Leisure Activities/Recreation - Travel * Older Adults",
+        "TaxonomyCodes": "PL-7000.4360 * YB-8000; LH-2700.6000 * YB-8000; PS-8000 * YB-8000; LH-2700.9500 * YB-8000; BD-5000.1470 * YB-8000; PL-8700 * YB-8000",
         "LastVerifiedByPhoneNumber": "Not Available",
         "FeeStructureSource": "Contact for information",
         "Eligibility": "Older adults 55 years and older",
